@@ -1,10 +1,10 @@
 {
   "sources": [
     {
-      "tracks": {},
       "albums": {},
       "artists": {},
       "artistsInsertions": {},
+      "tracks": {},
       "tracksStorages": []
     }
   ]
