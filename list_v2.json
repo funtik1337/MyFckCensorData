@@ -5,7 +5,16 @@
       "artists": {},
       "artistsInsertions": {},
       "tracks": {},
-      "tracksStorages": []
+      "tracksStorages": [
+        {
+          "tracks": {
+            "80585498": {
+              "durationMs": 182883,
+              "url": "https://raw.githubusercontent.com/funtik1337/MyFckCensorData/refs/heads/main/tracks/80585498.mp3"
+            }
+          }
+        }
+      ]
     }
   ]
 }
